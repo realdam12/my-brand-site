@@ -3,7 +3,9 @@
   padding: 0;
   box-sizing: border-box;
 }
-
+body {
+  background-color: #c0c0c0;
+}
 ul {
   list-style: none;
 }
@@ -25,10 +27,8 @@ button {
 
 :root {
   --inner: 1440px;
-  /* 디자인 1920 중 콘텐츠 폭 */
   --header-inner: 1600px;
   --point: #1e6bff;
-  /* 포인트 색 */
   --gray-bg: #f3f3f3;
 }
 
@@ -36,6 +36,7 @@ body {
   font-family: 'Noto Sans KR', sans-serif;
   color: #111;
   line-height: 1.5;
+  width: 100%;
 }
 
 /* 2) 공통 */
@@ -44,6 +45,8 @@ body {
   max-width: var(--inner);
   margin: 0 auto;
   padding: 0 20px;
+  position: relative;
+  height: 100%;
 }
 
 .section {
@@ -54,75 +57,15 @@ body {
   background: var(--gray-bg);
 }
 
-/* 로고 (Logo 컴포넌트, 헤더·푸터 공통): 마크 22×22 = 흰 막대 + 파란 막대 */
-.logo {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  font-size: 22px;
-  font-weight: 700;
-  line-height: 1;
-  color: #fff;
+
+.header .gnb,
+main,
+.footer {
+  transition: opacity 0.25s ease;
 }
 
-.logo .mark {
-  display: flex;
-  gap: 4px;
-}
-
-.logo .mark span {
-  width: 9px;
-  height: 22px;
-  background: #fff;
-}
-
-.logo .mark span+span {
-  background: var(--point);
-}
-
-
-.header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 10;
-  background: transparent;
-}
-
-.header .inner {
-  display: flex;
-  max-width: var(--header-inner);
-  justify-content: space-between;
-  align-items: center;
-  height: 110px;
-
-}
-
-.gnb {
-  display: flex;
-  gap: 48px
-}
-
-.header .lang {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.header .lang button {
-  border: none;
-  background: none;
-  color: inherit;
-  opacity: 0.5;
-  transition: opacity 0.3s;
-}
-
-.header .lang button:hover {
-  opacity: 0.8;
-}
-
-.header .lang button.active {
-  opacity: 1;
-  font-weight: 700;
+html.lang-fade .header .gnb,
+html.lang-fade main,
+html.lang-fade .footer {
+  opacity: 0;
 }

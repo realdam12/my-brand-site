@@ -9,6 +9,6 @@ export default defineConfig({
   },
   plugins: [react()],
   css:{
-    devSourcemap:ture
+    devSourcemap:true
   }
 })

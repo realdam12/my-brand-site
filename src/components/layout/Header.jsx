@@ -1,6 +1,7 @@
 import React from 'react'
 import Logo from '../common/Logo'
 import { useTranslation } from 'react-i18next'
+import './Header.css'
 const menuIds = ['about', 'business', 'sustain', 'projects', 'contact', 'news']
 
 const Header = () => {
@@ -32,7 +33,7 @@ const Header = () => {
                 </h1>
                 <nav>
                     <ul className="gnb">
-                        {menuIds.map((menu, index) => (
+                        {menus.map((menu, index) => (
                             <li key={index}>
                                 <a href={`#${menuIds[index]}`}>{menu}</a>
                             </li>
