@@ -1,107 +1,274 @@
+
+/* Hero 영역 */
 .hero {
     position: relative;
-    height: 960px;
+    width: 100%;
+    height: 930px;
     color: #fff;
-    background: #222;
+    background: #10191b;
     overflow: hidden;
 }
 
-.hero .bg{
+/* 배경 이미지 */
+.hero .bg {
     position: absolute;
     inset: 0;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     opacity: 0;
-    transition: opacity 1s;
+    transition: opacity 1s ease;
 }
-.hero .bg.active{
-    opacity: .6;
+
+.hero .bg.active {
+    opacity: 1;
 }
+
+/* 배경 영상 */
+.hero .bg-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* 배경 그라데이션 */
+.hero .bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(16, 25, 27, 0.95) 0%,
+        rgba(16, 25, 27, 0.65) 30%,
+        rgba(16, 25, 27, 0.2) 60%,
+        transparent 100%
+    );
+}
+
+/* 내부 레이아웃 */
 .hero .inner {
+    position: relative;
+    z-index: 2;
     display: flex;
     flex-direction: column;
     justify-content: center;
+    width: calc(100% - 320px);
+    max-width: 1600px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
 }
-.hero h1 {
-    font-size: 64px;
-    line-height: 1.3;
-    margin: 20px 0;
-}
+
+/* 텍스트 영역 */
 .hero .text {
+    width: 100%;
+    max-width: 850px;
+    padding-bottom: 80px;
     animation: heroUp 0.8s both;
 }
-@keyframes heroUp {
-    from{
-        opacity: 0;
-        transform: translateY(30px);
-    }
-    to{
-        opacity: 1;
-        transform: translateY(0);
-    }
+
+.hero .eyebrow {
+    margin: 0 0 32px;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    color: #e4e1d9;
 }
+
+.hero h1 {
+    margin: 0 0 42px;
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 106px;
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -3px;
+}
+
+.hero .desc {
+    margin: 0 0 12px;
+    font-size: 29px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: -0.8px;
+}
+
+.hero .small {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: -0.5px;
+    color: #e4e1d9;
+}
+
+/* 컬렉션 이동 버튼 */
+.hero .hero-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    min-width: 250px;
+    height: 62px;
+    padding: 0 24px;
+    margin-top: 46px;
+    box-sizing: border-box;
+    border: 1px solid #fff;
+    background: transparent;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 400;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.hero .hero-link:hover {
+    background-color: #fff;
+    color: #10191b;
+}
+
+.hero .hero-link .arrow {
+    font-size: 22px;
+    transition: transform 0.3s ease;
+}
+
+.hero .hero-link:hover .arrow {
+    transform: translateX(5px);
+}
+
+/* 슬라이드 컨트롤 */
 .hero .controls {
     position: absolute;
-    bottom: 80px;
-    left: 20px;
-    right: 20px;
+    bottom: 70px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    width: max-content;
+}
+
+/* 슬라이드 번호 */
+.hero .count {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 10px;
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 1px;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
 }
 
 .hero .count strong {
-    font-size: 26px;
+    font-size: 18px;
+    font-weight: 400;
 }
+
 .hero .count span {
-    opacity: .7;
-    font-size: 14px;
+    font-size: 18px;
+    opacity: 0.7;
 }
+
+/* 슬라이드 진행 바 */
 .hero .bar {
-    width: 220px;
+    width: 200px;
     height: 2px;
-    background-color: #ffffff35;
-    margin-left: 24px;
+    background-color: #ffffff45;
 }
-.hero .bar .fill{
+
+.hero .bar .fill {
     display: block;
+    width: 0;
     height: 100%;
     background-color: #fff;
     animation: heroBar linear forwards;
 }
-.hero .bar .fill.paused{
-    animation-play-state:paused ;
-}
-@keyframes heroBar {
-    from{
-        width: 0;
-    }
-    to{
-        width: 100%;
-    }   
+
+.hero .bar .fill.paused {
+    animation-play-state: paused;
 }
 
+/* 슬라이드 조작 버튼 */
 .hero .buttons {
     display: flex;
-    gap: 12px;
-}
-.hero .buttons button{
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    border: 1px solid #ffffffb5;
-    background-color: transparent;
-    color: #ffffffd1;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
 }
 
-.hero .buttons button:hover{
-    border: 1px solid #fff;
+.hero .buttons button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    color: #ffffffb5;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.hero .buttons button:first-child {
+    font-size: 14px;
+}
+
+.hero .buttons button:nth-child(2),
+.hero .buttons button:nth-child(3) {
+    padding-bottom: 2px;
+}
+
+.hero .buttons button:hover {
     color: #fff;
-
 }
+
+.hero .buttons button:focus-visible,
+.hero .hero-link:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 5px;
+}
+
+/* 스크롤 문구 숨김 */
 .hero .scroll {
-    margin-left: auto;
-    font-size: 13px;
-    font-weight: 700;
+    display: none;
+}
+
+/* 텍스트 등장 애니메이션 */
+@keyframes heroUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 진행 바 애니메이션 */
+@keyframes heroBar {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
 }

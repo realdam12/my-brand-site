@@ -1,0 +1,61 @@
+.about { background: #f8f7f4; color: #1c1c1a; min-height: 680px; padding: 120px 0; scroll-margin-top: 100px; }
+.about .inner { width: calc(100% - 320px); max-width: 1600px; height: auto; margin: 0 auto; padding: 0; }
+.about .top { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 70px; align-items: start; }
+.about .section-title { display: block; margin: 0; }
+.about .section-title .eyebrow { font: 400 17px Arial, sans-serif; letter-spacing: 2px; color: #62645f; margin: 0 0 28px; }
+.about .section-title .eyebrow::after { display: none; }
+.about .section-title h2 { font-family: "Times New Roman", Georgia, serif; font-size: clamp(44px, 4.6vw, 88px); font-weight: 400; line-height: 1.05; letter-spacing: -2px; margin: 0; }
+.about .section-title h2 span { display: block; }
+.about .desc { min-width: 0; max-width: none; padding: 42px 0 0; }
+.about .desc h3 { font-size: 34px; font-weight: 500; line-height: 1.4; letter-spacing: -1px; margin-bottom: 24px; }
+.about .desc-text { display: flex; flex-direction: column; gap: 5px; }
+.about .desc p { font-size: 24px; line-height: 1.65; color: #53554f; letter-spacing: -.6px; word-break: keep-all; }
+.about .about-link { display: inline-flex; align-items: center; justify-content: space-between; width: 205px; height: 62px; padding: 0 24px; margin-top: 40px; border: 1px solid #1c1c1a; border-radius: 0; color: #1c1c1a; background: transparent; font: 400 17px Arial, sans-serif; text-decoration: none; transition: background-color .3s, color .3s; }
+.about .about-link::before { display: none; }
+.about .about-link:hover { background: #1c1c1a; color: white; }
+.about .about-link .arrow { font-size: 24px; transition: transform .3s; }
+.about .about-link:hover .arrow { transform: translateX(4px); }
+.about .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 38px; margin: 90px 0 0; padding: 0; list-style: none; }
+.about .stats li { display: flex; align-items: center; gap: 24px; border-top: 1px solid #b7b8b0; padding-top: 24px; }
+.about .stats .num { font: 400 17px Arial, sans-serif; color: #777972; font-variant-numeric: tabular-nums; }
+.about .stats .label { font: 400 27px Arial, sans-serif; letter-spacing: 1px; }
+.about .stats .arrow { margin-left: auto; font-size: 28px; }
+.about .reveal { opacity: 0; transform: translateY(20px); transition: opacity .6s ease, transform .6s ease; transition-delay: var(--delay, 0ms); }
+.about .in-view .reveal { opacity: 1; transform: translateY(0); }
+@media (max-width: 1280px) {
+  .about .inner { width: calc(100% - 96px); }
+  .about .top { gap: 40px; }
+}
+@media (max-width: 1024px) {
+  .about { min-height: auto; padding: 90px 0; }
+  .about .top { grid-template-columns: 1fr 1fr; }
+  .about .section-title .eyebrow { font-size: 14px; margin-bottom: 24px; }
+  .about .section-title h2 { font-size: clamp(36px, 5vw, 52px); letter-spacing: -1.5px; }
+  .about .desc { padding-top: 30px; }
+  .about .desc h3 { font-size: 26px; margin-bottom: 18px; }
+  .about .desc p { font-size: 18px; }
+  .about .about-link { width: 180px; height: 54px; margin-top: 30px; font-size: 15px; }
+  .about .stats { gap: 24px; margin-top: 70px; }
+  .about .stats li { gap: 16px; padding-top: 20px; }
+  .about .stats .label { font-size: 20px; }
+  .about .stats .num { font-size: 14px; }
+  .about .stats .arrow { font-size: 22px; }
+}
+@media (max-width: 700px) {
+  .about { padding: 64px 0; }
+  .about .inner { width: calc(100% - 40px); }
+  .about .top { grid-template-columns: 1fr; gap: 36px; }
+  .about .section-title .eyebrow { font-size: 12px; letter-spacing: 1.5px; margin-bottom: 22px; }
+  .about .section-title h2 { font-size: clamp(36px, 11.5vw, 48px); line-height: 1.1; letter-spacing: -1px; }
+  .about .desc { padding-top: 0; }
+  .about .desc h3 { font-size: 24px; margin-bottom: 18px; }
+  .about .desc p { font-size: 16px; line-height: 1.8; letter-spacing: -.3px; }
+  .about .about-link { width: 165px; height: 48px; padding: 0 16px; margin-top: 28px; font-size: 14px; }
+  .about .stats { grid-template-columns: 1fr; gap: 22px; margin-top: 50px; }
+  .about .stats li { padding-top: 18px; gap: 20px; }
+  .about .stats .label { font-size: 21px; }
+  .about .stats .num { font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .about .reveal { opacity: 1; transform: none; transition: none; }
+}

@@ -1,169 +1,183 @@
-{
-    "common": {
-        "prev": "Previous slide",
-        "next": "Next slide",
-        "pause": "Pause",
-        "play": "Play"
-    },
-    "header": {
-        "menus": [
-            "About",
-            "Business",
-            "Sustainability",
-            "Projects",
-            "Contact",
-            "Newsroom"
-        ]
-    },
-    "hero": {
-        "slides": [
-            {
-                "eyebrow": "VISION 2030",
-                "title": [
-                    "Building trust through technology,",
-                    "setting tomorrow's standard"
-                ],
-                "desc": "From materials to finished products, HANGYEOL builds a solid foundation for industry."
-            },
-            {
-                "eyebrow": "GLOBAL NETWORK",
-                "title": [
-                    "Across 14 countries,",
-                    "one promise of quality"
-                ],
-                "desc": "Wherever we make it, the HANGYEOL standard stays the same."
-            },
-            {
-                "eyebrow": "SUSTAINABILITY",
-                "title": [
-                    "Choosing the right path,",
-                    "building a better future"
-                ],
-                "desc": "Putting the environment and safety first is the HANGYEOL way."
-            }
-        ]
-    },
-    "about": {
-        "title": "A standard in manufacturing and technology since 1998",
-        "button": "Our History →",
-        "desc": [
-            "Starting with automotive parts machining, HANGYEOL has grown into materials, mobility, energy and digital businesses.",
-            "No matter how much we grow, our first principle stays the same: the promised quality, on the promised date."
-        ],
-        "stats": [
-            {
-                "num": 28,
-                "unit": "yrs",
-                "label": "In business"
-            },
-            {
-                "num": 1200,
-                "unit": "",
-                "label": "Employees"
-            },
-            {
-                "num": 14,
-                "unit": "",
-                "label": "Countries"
-            },
-            {
-                "num": 340,
-                "unit": "B KRW",
-                "label": "Annual revenue"
-            }
-        ]
-    },
-    "business": {
-        "title": "Our Business",
-        "link": "View key projects",
-        "items": [
-            {
-                "name": "Materials",
-                "desc": "We compound our own rubber and plastic materials to set the base quality of every part."
-            },
-            {
-                "name": "Components",
-                "desc": "We supply automotive sealing and anti-vibration parts to carmakers at home and abroad."
-            },
-            {
-                "name": "General Trading",
-                "desc": "Our network across 14 countries reliably connects raw materials and finished goods."
-            },
-            {
-                "name": "Sports Fashion",
-                "desc": "We work with global brands on footwear and apparel, from planning to production."
-            },
-            {
-                "name": "Chemical",
-                "desc": "We prepare for the next industry with eco-friendly materials and fine chemicals."
-            }
-        ]
-    },
-    "sustain": {
-        "title": "The right path over the easy one: our pursuit of a better future continues",
-        "items": [
-            "Social Contribution",
-            "Environment",
-            "Health & Safety",
-            "Ethics",
-            "Shared Growth",
-            "Talent Development"
-        ],
-        "goTo": "Go to slide {{num}}"
-    },
-    "projects": {
-        "title": "Key Projects",
-        "link": "View key projects",
-        "button": "Learn more →",
-        "items": [
-            {
-                "name": "North America Plant 2",
-                "meta": "Overseas · 2026",
-                "title": "Faster, closer to our customers",
-                "desc": "Our second production base for the North American market. Local production cut lead times in half."
-            },
-            {
-                "name": "Smart Factory Transition",
-                "meta": "Korea · 2025",
-                "title": "A factory run on data",
-                "desc": "Real-time monitoring on every line at Changwon Plant 1 cut the defect rate by 30%."
-            }
-        ]
-    },
-    "recruit": {
-        "title": "We're looking for people and partners to grow with",
-        "desc": "Find job openings and business inquiries right below.",
-        "careers": "Careers →",
-        "contact": "Business Inquiry →"
-    },
-    "news": {
-        "title": "Newsroom",
-        "link": "View all",
-        "types": {
-            "press": "Press Release",
-            "video": "Videos",
-            "magazine": "Magazine"
-        }
-    },
-    "footer": {
-        "menus": [
-            "About",
-            "Business",
-            "History",
-            "Sustainability",
-            "Projects",
-            "Newsroom",
-            "Contact"
-        ],
-        "familySites": [
-            "HANGYEOL Materials",
-            "HANGYEOL Mobility",
-            "HANGYEOL Energy",
-            "HANGYEOL Digital"
-        ],
-        "address": "12F HANGYEOL Tower, 00 Sejong-daero, Jung-gu, Seoul · CEO Kim Hangyeol · Business Reg. No. 000-00-00000",
-        "privacy": "Privacy Policy",
-        "terms": "Terms of Use",
-        "copy": "© 2026 HANGYEOL. All rights reserved. (Fictional company for class)"
-    }
-}
+                {
+                    "common": {
+                        "prev": "Previous slide",
+                        "next": "Next slide",
+                        "pause": "Pause",
+                        "play": "Play",
+                        "goTo": "Go to slide {{num}}"
+                    },
+                    "header": {
+                        "menus": [
+                            "ABOUT",
+                            "COLLECTION",
+                            "CAMPAIGN",
+                            "STORY"
+                        ],
+                        "language": "KR / EN"
+                    },
+                    "hero": {
+                        "scroll": "SCROLL ↓",
+                        "slides": [
+                            {
+                                "eyebrow": "OBJECTS FOR THE TABLE",
+                                "title": [
+                                    "Beyond",
+                                    "the ordinary."
+                                ],
+                                "desc": "Making the everyday table unexpected and beautiful.",
+                                "small": "Nuflaat blurs the line between everyday life and design objects.",
+                                "button": "Explore collection"
+                            },
+                            {
+                                "eyebrow": "THE NUFLAAT COLLECTION",
+                                "title": [
+                                    "Not just",
+                                    "tableware."
+                                ],
+                                "desc": "New forms for the familiar table.",
+                                "small": "Discover table objects that reflect your personal taste.",
+                                "button": "Discover collection"
+                            },
+                            {
+                                "eyebrow": "DESIGN FOR EVERYDAY",
+                                "title": [
+                                    "Made for",
+                                    "your moments."
+                                ],
+                                "desc": "Make the little moments of everyday life more special.",
+                                "small": "Create a table of your own with Nuflaat.",
+                                "button": "Explore Nuflaat"
+                            }
+                        ]
+                    },
+                    "about": {
+                        "title": "01 / ABOUT NUFLAAT",
+                        "button": [
+                            "A different way",
+                            "to set the table."
+                        ],
+                        "subtitle": "A fresh perspective on the table",
+                        "desc": [
+                            "We bring unexpected forms to familiar cups and tableware.",
+                            "Unexpected delight begins with the small objects you touch.",
+                            "Design that makes your everyday a little more special."
+                        ],
+                        "cta": "Our story",
+                        "stats": [
+                            {
+                                "num": 1,
+                                "unit": "",
+                                "label": "FORM"
+                            },
+                            {
+                                "num": 2,
+                                "unit": "",
+                                "label": "MATERIAL"
+                            },
+                            {
+                                "num": 3,
+                                "unit": "",
+                                "label": "EVERYDAY"
+                            }
+                        ]
+                    },
+                    "business": {
+                        "eyebrow": "02 / THE COLLECTION",
+                        "title": "Not just tableware.",
+                        "desc": "A collection of distinctive objects for the everyday table.",
+                        "link": "VIEW ALL",
+                        "range": "01 — 04",
+                        "detail": "DISCOVER THE DETAILS ↗",
+                        "items": [
+                            {
+                                "name": "LipStick Opener",
+                                "desc": "Lipstick-shaped opener"
+                            },
+                            {
+                                "name": "THE COOKIE EDIT",
+                                "meta": "01 / THE COOKIE EDIT",
+                                "title": "A little playful.",
+                                "desc": "Playful details bring a fresh twist to familiar glassware.\nSmall changes transform the mood of the table.",
+                                "button": "Explore glassware"
+                            },
+                            {
+                                "name": "THE GIFT EDIT",
+                                "meta": "02 / THE GIFT EDIT",
+                                "title": "An unexpected gift.",
+                                "desc": "A special gift that reflects your taste.\nMake the moments you share even more memorable.",
+                                "button": "Discover gifts"
+                            }
+                        ]
+                    },
+                    "recruit": {
+                        "eyebrow": "NUFLAAT / DESIGN FOR EVERYDAY",
+                        "title": "Make the everyday extraordinary.",
+                        "desc": "Go beyond the ordinary and create a table of your own.",
+                        "careers": "EXPLORE NUFLAAT ↗",
+                        "contact": ""
+                    },
+                    "news": {
+                        "eyebrow": "05 / DISCOVER MORE",
+                        "title": "More to explore.",
+                        "link": "",
+                        "types": {},
+                        "items": [
+                            {
+                                "name": "Takeaway Cup",
+                                "desc": "Cups"
+                            },
+                            {
+                                "name": "Cookie Glass",
+                                "desc": "Glassware"
+                            },
+                            {
+                                "name": "Choco Cookie Glass",
+                                "desc": "Glassware"
+                            },
+                            {
+                                "name": "Glass Objects",
+                                "desc": "Glass objects"
+                            },
+                            {
+                                "name": "Line mug",
+                                "desc": "Ceramics"
+                            }
+                        ]
+                    },
+                    "footer": {
+                        "brand": "Nuflaat",
+                        "desc": "Objects for a different everyday.",
+                        "menus": [
+                            "About",
+                            "Collection",
+                            "Campaign",
+                            "Brand story",
+                            "Contact",
+                            "KR / EN"
+                        ],
+                        "groups": [
+                            {
+                                "title": "EXPLORE",
+                                "items": [
+                                    "About",
+                                    "Collection",
+                                    "Campaign"
+                                ]
+                            },
+                            {
+                                "title": "INFORMATION",
+                                "items": [
+                                    "Brand story",
+                                    "Contact",
+                                    "KR / EN"
+                                ]
+                            }
+                        ],
+                        "familySites": [],
+                        "address": "",
+                        "privacy": "Privacy Policy",
+                        "terms": "Terms of Use",
+                        "copy": "© Nuflaat. All rights reserved.",
+                        "concept": "DESIGN CONCEPT / NUFLAAT"
+                    }
+                }

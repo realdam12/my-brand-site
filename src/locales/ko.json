@@ -1,169 +1,216 @@
+
 {
     "common": {
         "prev": "이전 슬라이드",
         "next": "다음 슬라이드",
         "pause": "일시정지",
-        "play": "재생"
+        "play": "재생",
+        "goTo": "{{num}}번 슬라이드로"
     },
     "header": {
         "menus": [
-            "회사소개",
-            "사업영역",
-            "지속가능경영",
-            "프로젝트",
-            "문의",
-            "홍보센터"
-        ]
+            "ABOUT",
+            "COLLECTION",
+            "CAMPAIGN",
+            "STORY"
+        ],
+        "language": "KR / EN"
     },
     "hero": {
+        "scroll": "SCROLL ↓",
         "slides": [
             {
-                "eyebrow": "VISION 2030",
+                "eyebrow": "OBJECTS FOR THE TABLE",
                 "title": [
-                    "기술로 신뢰를 쌓고,",
-                    "내일의 기준을 만듭니다"
+                    "Beyond",
+                    "the ordinary."
                 ],
-                "desc": "소재에서 완성품까지, 한결그룹은 산업의 기본을 단단하게 만듭니다."
+                "desc": "평범한 식탁을 낯설고 아름답게.",
+                "small": "일상과 오브제의 경계를 허무는 누플랏.",
+                "button": "Explore collection"
             },
             {
-                "eyebrow": "GLOBAL NETWORK",
+                "eyebrow": "THE NUFLAAT COLLECTION",
                 "title": [
-                    "14개국 현장에서,",
-                    "같은 품질을 약속합니다"
+                    "Not just",
+                    "tableware."
                 ],
-                "desc": "어느 나라에서 만들어도 한결의 기준은 하나입니다."
+                "desc": "익숙한 식탁에 더하는 새로운 형태.",
+                "small": "당신의 취향을 담은 테이블 오브제를 만나보세요.",
+                "button": "Discover collection"
             },
             {
-                "eyebrow": "SUSTAINABILITY",
+                "eyebrow": "DESIGN FOR EVERYDAY",
                 "title": [
-                    "쉬운 길보다 옳은 길로,",
-                    "더 나은 미래를 만듭니다"
+                    "Made for",
+                    "your moments."
                 ],
-                "desc": "환경과 안전을 먼저 생각하는 것이 한결의 방식입니다."
+                "desc": "일상의 작은 순간을 더욱 특별하게.",
+                "small": "누플랏과 함께 완성하는 당신만의 식탁.",
+                "button": "Explore Nuflaat"
             }
         ]
     },
     "about": {
-        "title": "1998년부터 이어 온 제조와 기술의 기준",
-        "button": "연혁 보기 →",
-        "desc": [
-            "한결그룹은 자동차 부품 가공으로 시작해 소재, 모빌리티, 에너지, 디지털 사업까지 영역을 넓혀 왔습니다.",
-            "규모가 커져도 처음의 원칙은 같습니다. 약속한 품질을 약속한 날짜에 지키는 것입니다."
+        "title": "01 / ABOUT NUFLAAT",
+        "button": [
+            "A different way",
+            "to set the table."
         ],
+        "subtitle": "식탁 위의 새로운 시선",
+        "desc": [
+            "익숙한 컵과 식기에 예상하지 못한 형태를 더합니다.",
+            "손에 닿는 작은 오브제에서 시작되는 낯선 즐거움.",
+            "당신의 일상을 조금 더 특별하게 만드는 디자인입니다."
+        ],
+        "cta": "Our story",
         "stats": [
             {
-                "num": 28,
-                "unit": "년",
-                "label": "업력"
+                "num": 1,
+                "unit": "",
+                "label": "FORM"
             },
             {
-                "num": 1200,
-                "unit": "명",
-                "label": "임직원"
+                "num": 2,
+                "unit": "",
+                "label": "MATERIAL"
             },
             {
-                "num": 14,
-                "unit": "개국",
-                "label": "글로벌 거점"
-            },
-            {
-                "num": 3400,
-                "unit": "억",
-                "label": "연 매출"
+                "num": 3,
+                "unit": "",
+                "label": "EVERYDAY"
             }
         ]
     },
     "business": {
-        "title": "사업 영역",
-        "link": "주요 프로젝트 보기",
+        "eyebrow": "02 / THE COLLECTION",
+        "title": "Not just tableware.",
+        "desc": "매일의 식탁을 위한 독창적인 오브제 컬렉션",
+        "link": "VIEW ALL",
+        "range": "01 — 04",
+        "detail": "DISCOVER THE DETAILS ↗",
         "items": [
             {
-                "name": "소재",
-                "desc": "고무·플라스틱 원료를 직접 배합해 부품의 기본 품질을 만듭니다."
+                "name": "LipStick Opener",
+                "desc": "립스틱 오프너"
             },
             {
-                "name": "부품",
-                "desc": "자동차 실링·방진 부품을 국내외 완성차 업체에 공급합니다."
+                "name": "Cup & Saucer",
+                "desc": "컵과 소서"
             },
             {
-                "name": "종합무역",
-                "desc": "14개국 네트워크로 원자재와 완제품을 안정적으로 연결합니다."
+                "name": "Table Objects",
+                "desc": "메탈 테이블 오브제"
             },
             {
-                "name": "스포츠패션",
-                "desc": "글로벌 브랜드의 신발과 의류를 기획부터 생산까지 함께합니다."
-            },
-            {
-                "name": "화학",
-                "desc": "친환경 소재와 정밀 화학 제품으로 다음 산업을 준비합니다."
+                "name": "Cutlery",
+                "desc": "커틀러리"
             }
         ]
     },
     "sustain": {
-        "title": "쉬운 길보다는 옳은 길로, 더 나은 미래를 위한 탐구는 계속됩니다",
+        "eyebrow": "03 / CAMPAIGN",
+        "title": "Objects in motion.",
+        "desc": "식기와 이미지가 만나는 순간",
         "items": [
-            "사회공헌",
-            "환경경영",
-            "안전보건",
-            "윤리경영",
-            "동반성장",
-            "인재육성"
+            "Cookie Glass",
+            "Choco Cookie Glass",
+            "Cookie Glass Detail",
+            "Table Objects"
         ],
         "goTo": "{{num}}번 슬라이드로"
     },
     "projects": {
-        "title": "핵심 프로젝트",
-        "link": "주요 프로젝트 보기",
+        "eyebrow": "04 / THE NUFLAAT EDIT",
+        "title": "Made for your moments.",
+        "link": "",
         "button": "자세히 보기 →",
         "items": [
             {
-                "name": "북미 2공장 구축",
-                "meta": "해외 · 2026",
-                "title": "고객 곁에서 더 빠르게",
-                "desc": "북미 시장 공략을 위한 두 번째 생산 거점입니다. 현지 생산으로 납기를 절반으로 줄였습니다."
+                "name": "THE COOKIE EDIT",
+                "meta": "01 / THE COOKIE EDIT",
+                "title": "A little playful.",
+                "desc": "익숙한 글라스에 더해진 위트 있는 디테일.\n작은 변화가 식탁의 분위기를 바꿉니다.",
+                "button": "Explore glassware"
             },
             {
-                "name": "스마트팩토리 전환",
-                "meta": "국내 · 2025",
-                "title": "데이터로 움직이는 공장",
-                "desc": "창원 1공장 전 라인에 실시간 모니터링을 도입해 불량률을 30% 낮췄습니다."
+                "name": "THE GIFT EDIT",
+                "meta": "02 / THE GIFT EDIT",
+                "title": "An unexpected gift.",
+                "desc": "취향을 담아 건네는 특별한 선물.\n함께하는 순간을 더욱 오래 기억하게 합니다.",
+                "button": "Discover gifts"
             }
         ]
     },
     "recruit": {
-        "title": "함께 성장할 인재와 파트너를 찾습니다",
-        "desc": "채용 공고와 사업 제휴 문의는 아래에서 바로 확인하실 수 있습니다.",
-        "careers": "인재채용 →",
-        "contact": "사업 문의 →"
+        "eyebrow": "NUFLAAT / DESIGN FOR EVERYDAY",
+        "title": "Make the everyday extraordinary.",
+        "desc": "평범함 너머, 당신만의 식탁을 완성하세요.",
+        "careers": "EXPLORE NUFLAAT ↗",
+        "contact": ""
     },
     "news": {
-        "title": "홍보 센터",
-        "link": "전체 보기",
-        "types": {
-            "press": "보도자료",
-            "video": "홍보영상",
-            "magazine": "사보"
-        }
+        "eyebrow": "05 / DISCOVER MORE",
+        "title": "More to explore.",
+        "link": "",
+        "types": {},
+        "items": [
+            {
+                "name": "Takeaway Cup",
+                "desc": "컵"
+            },
+            {
+                "name": "Cookie Glass",
+                "desc": "글라스"
+            },
+            {
+                "name": "Choco Cookie Glass",
+                "desc": "글라스"
+            },
+            {
+                "name": "Glass Objects",
+                "desc": "글라스 오브제"
+            },
+            {
+                "name": "Line mug",
+                "desc": "도예"
+            }
+        ]
     },
     "footer": {
+        "brand": "Nuflaat",
+        "desc": "Objects for a different everyday.",
         "menus": [
-            "회사소개",
-            "사업영역",
-            "연혁",
-            "지속가능경영",
-            "프로젝트",
-            "홍보센터",
-            "문의"
+            "About",
+            "Collection",
+            "Campaign",
+            "Brand story",
+            "Contact",
+            "KR / EN"
         ],
-        "familySites": [
-            "한결소재",
-            "한결모빌리티",
-            "한결에너지",
-            "한결디지털"
+        "groups": [
+            {
+                "title": "EXPLORE",
+                "items": [
+                    "About",
+                    "Collection",
+                    "Campaign"
+                ]
+            },
+            {
+                "title": "INFORMATION",
+                "items": [
+                    "Brand story",
+                    "Contact",
+                    "KR / EN"
+                ]
+            }
         ],
-        "address": "서울특별시 중구 세종대로 00, 한결타워 12층 · 대표이사 김한결 · 사업자등록번호 000-00-00000",
+        "familySites": [],
+        "address": "",
         "privacy": "개인정보처리방침",
         "terms": "이용약관",
-        "copy": "© 2026 HANGYEOL. All rights reserved. (수업용 가상 회사)"
+        "copy": "© Nuflaat. All rights reserved.",
+        "concept": "DESIGN CONCEPT / NUFLAAT"
     }
 }
