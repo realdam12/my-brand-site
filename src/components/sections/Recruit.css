@@ -1,0 +1,6 @@
+.section.recruit { height: 432px; display: grid; place-items: center; text-align: center; background: #192726; color: #f8f7f4; padding: 0; }
+.recruit .eyebrow { color: #b8c2bd; letter-spacing: 3px; margin-bottom: 38px; }
+.recruit h2 { font: 400 76px/1.12 'Times New Roman',Georgia,serif; letter-spacing: -2px; margin-bottom: 22px; }
+.recruit .desc { color: #d7ded8; font-size: 24px; }
+.recruit a { display: inline-block; margin-top: 30px; font-size: 17px; letter-spacing: 1px; }
+.recruit a:hover { text-decoration: underline; }

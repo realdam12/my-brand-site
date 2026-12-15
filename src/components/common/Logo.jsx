@@ -1,12 +1,4 @@
 import React from 'react'
 import './Logo.css'
-
-const Logo = () => {
-  return (
-    <a href='#' className='logo'>
-        Nuflaat
-    </a>
-  )
-}
-
+const Logo = () => <a href="#home" className="logo" aria-label="Nuflaat home">Nuflaat</a>
 export default Logo

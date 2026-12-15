@@ -1,183 +1,216 @@
-                {
-                    "common": {
-                        "prev": "Previous slide",
-                        "next": "Next slide",
-                        "pause": "Pause",
-                        "play": "Play",
-                        "goTo": "Go to slide {{num}}"
-                    },
-                    "header": {
-                        "menus": [
-                            "ABOUT",
-                            "COLLECTION",
-                            "CAMPAIGN",
-                            "STORY"
-                        ],
-                        "language": "KR / EN"
-                    },
-                    "hero": {
-                        "scroll": "SCROLL ↓",
-                        "slides": [
-                            {
-                                "eyebrow": "OBJECTS FOR THE TABLE",
-                                "title": [
-                                    "Beyond",
-                                    "the ordinary."
-                                ],
-                                "desc": "Making the everyday table unexpected and beautiful.",
-                                "small": "Nuflaat blurs the line between everyday life and design objects.",
-                                "button": "Explore collection"
-                            },
-                            {
-                                "eyebrow": "THE NUFLAAT COLLECTION",
-                                "title": [
-                                    "Not just",
-                                    "tableware."
-                                ],
-                                "desc": "New forms for the familiar table.",
-                                "small": "Discover table objects that reflect your personal taste.",
-                                "button": "Discover collection"
-                            },
-                            {
-                                "eyebrow": "DESIGN FOR EVERYDAY",
-                                "title": [
-                                    "Made for",
-                                    "your moments."
-                                ],
-                                "desc": "Make the little moments of everyday life more special.",
-                                "small": "Create a table of your own with Nuflaat.",
-                                "button": "Explore Nuflaat"
-                            }
-                        ]
-                    },
-                    "about": {
-                        "title": "01 / ABOUT NUFLAAT",
-                        "button": [
-                            "A different way",
-                            "to set the table."
-                        ],
-                        "subtitle": "A fresh perspective on the table",
-                        "desc": [
-                            "We bring unexpected forms to familiar cups and tableware.",
-                            "Unexpected delight begins with the small objects you touch.",
-                            "Design that makes your everyday a little more special."
-                        ],
-                        "cta": "Our story",
-                        "stats": [
-                            {
-                                "num": 1,
-                                "unit": "",
-                                "label": "FORM"
-                            },
-                            {
-                                "num": 2,
-                                "unit": "",
-                                "label": "MATERIAL"
-                            },
-                            {
-                                "num": 3,
-                                "unit": "",
-                                "label": "EVERYDAY"
-                            }
-                        ]
-                    },
-                    "business": {
-                        "eyebrow": "02 / THE COLLECTION",
-                        "title": "Not just tableware.",
-                        "desc": "A collection of distinctive objects for the everyday table.",
-                        "link": "VIEW ALL",
-                        "range": "01 — 04",
-                        "detail": "DISCOVER THE DETAILS ↗",
-                        "items": [
-                            {
-                                "name": "LipStick Opener",
-                                "desc": "Lipstick-shaped opener"
-                            },
-                            {
-                                "name": "THE COOKIE EDIT",
-                                "meta": "01 / THE COOKIE EDIT",
-                                "title": "A little playful.",
-                                "desc": "Playful details bring a fresh twist to familiar glassware.\nSmall changes transform the mood of the table.",
-                                "button": "Explore glassware"
-                            },
-                            {
-                                "name": "THE GIFT EDIT",
-                                "meta": "02 / THE GIFT EDIT",
-                                "title": "An unexpected gift.",
-                                "desc": "A special gift that reflects your taste.\nMake the moments you share even more memorable.",
-                                "button": "Discover gifts"
-                            }
-                        ]
-                    },
-                    "recruit": {
-                        "eyebrow": "NUFLAAT / DESIGN FOR EVERYDAY",
-                        "title": "Make the everyday extraordinary.",
-                        "desc": "Go beyond the ordinary and create a table of your own.",
-                        "careers": "EXPLORE NUFLAAT ↗",
-                        "contact": ""
-                    },
-                    "news": {
-                        "eyebrow": "05 / DISCOVER MORE",
-                        "title": "More to explore.",
-                        "link": "",
-                        "types": {},
-                        "items": [
-                            {
-                                "name": "Takeaway Cup",
-                                "desc": "Cups"
-                            },
-                            {
-                                "name": "Cookie Glass",
-                                "desc": "Glassware"
-                            },
-                            {
-                                "name": "Choco Cookie Glass",
-                                "desc": "Glassware"
-                            },
-                            {
-                                "name": "Glass Objects",
-                                "desc": "Glass objects"
-                            },
-                            {
-                                "name": "Line mug",
-                                "desc": "Ceramics"
-                            }
-                        ]
-                    },
-                    "footer": {
-                        "brand": "Nuflaat",
-                        "desc": "Objects for a different everyday.",
-                        "menus": [
-                            "About",
-                            "Collection",
-                            "Campaign",
-                            "Brand story",
-                            "Contact",
-                            "KR / EN"
-                        ],
-                        "groups": [
-                            {
-                                "title": "EXPLORE",
-                                "items": [
-                                    "About",
-                                    "Collection",
-                                    "Campaign"
-                                ]
-                            },
-                            {
-                                "title": "INFORMATION",
-                                "items": [
-                                    "Brand story",
-                                    "Contact",
-                                    "KR / EN"
-                                ]
-                            }
-                        ],
-                        "familySites": [],
-                        "address": "",
-                        "privacy": "Privacy Policy",
-                        "terms": "Terms of Use",
-                        "copy": "© Nuflaat. All rights reserved.",
-                        "concept": "DESIGN CONCEPT / NUFLAAT"
-                    }
-                }
+{
+  "common": {
+    "prev": "Previous slide",
+    "next": "Next slide",
+    "pause": "Pause",
+    "play": "Play",
+    "goTo": "Go to slide {{num}}"
+  },
+  "header": {
+    "menus": [
+      "ABOUT",
+      "COLLECTION",
+      "CAMPAIGN",
+      "STORY"
+    ],
+    "language": "KR / EN"
+  },
+  "hero": {
+    "scroll": "SCROLL ↓",
+    "slides": [
+      {
+        "eyebrow": "OBJECTS FOR THE TABLE",
+        "title": [
+          "Beyond",
+          "the ordinary."
+        ],
+        "desc": "Making the everyday table unexpected and beautiful.",
+        "small": "Nuflaat blurs the line between everyday life and design objects.",
+        "button": "Explore collection"
+      },
+      {
+        "eyebrow": "THE NUFLAAT COLLECTION",
+        "title": [
+          "Not just",
+          "tableware."
+        ],
+        "desc": "New forms for the familiar table.",
+        "small": "Discover table objects that reflect your personal taste.",
+        "button": "Discover collection"
+      },
+      {
+        "eyebrow": "DESIGN FOR EVERYDAY",
+        "title": [
+          "Made for",
+          "your moments."
+        ],
+        "desc": "Make the little moments of everyday life more special.",
+        "small": "Create a table of your own with Nuflaat.",
+        "button": "Explore Nuflaat"
+      }
+    ]
+  },
+  "about": {
+    "title": "01 / ABOUT NUFLAAT",
+    "button": [
+      "A different way",
+      "to set the table."
+    ],
+    "subtitle": "A fresh perspective on the table",
+    "desc": [
+      "We bring unexpected forms to familiar cups and tableware.",
+      "Unexpected delight begins with the small objects you touch.",
+      "Design that makes your everyday a little more special."
+    ],
+    "cta": "Our story",
+    "stats": [
+      {
+        "num": 1,
+        "unit": "",
+        "label": "FORM"
+      },
+      {
+        "num": 2,
+        "unit": "",
+        "label": "MATERIAL"
+      },
+      {
+        "num": 3,
+        "unit": "",
+        "label": "EVERYDAY"
+      }
+    ]
+  },
+  "business": {
+    "eyebrow": "02 / THE COLLECTION",
+    "title": "Not just tableware.",
+    "desc": "A collection of distinctive objects for the everyday table.",
+    "link": "VIEW ALL",
+    "range": "01 — 04",
+    "detail": "DISCOVER THE DETAILS ↗",
+    "items": [
+      {
+        "name": "LipStick Opener",
+        "desc": "Lipstick-shaped opener"
+      },
+      {
+        "name": "Cup & Saucer",
+        "desc": "Cups and saucers"
+      },
+      {
+        "name": "Table Objects",
+        "desc": "Metal table objects"
+      },
+      {
+        "name": "Cutlery",
+        "desc": "Cutlery"
+      }
+    ]
+  },
+  "sustain": {
+    "eyebrow": "03 / CAMPAIGN",
+    "title": "Objects in motion.",
+    "desc": "Where tableware meets imagery.",
+    "items": [
+      "Choco Cookie Glass",
+      "Choco Cookie Glass Detail",
+      "Choco Cookie Glass Side",
+      "Cookie Glass"
+    ],
+    "goTo": "Go to slide {{num}}"
+  },
+  "projects": {
+    "eyebrow": "04 / THE NUFLAAT EDIT",
+    "title": "Made for your moments.",
+    "link": "",
+    "button": "Learn more →",
+    "items": [
+      {
+        "name": "THE COOKIE EDIT",
+        "meta": "01 / THE COOKIE EDIT",
+        "title": "A little playful.",
+        "desc": "Playful details bring a fresh twist to familiar glassware.\nSmall changes transform the mood of the table.",
+        "button": "Explore glassware"
+      },
+      {
+        "name": "THE GIFT EDIT",
+        "meta": "02 / THE GIFT EDIT",
+        "title": "An unexpected gift.",
+        "desc": "A special gift that reflects your taste.\nMake the moments you share even more memorable.",
+        "button": "Discover gifts"
+      }
+    ]
+  },
+  "recruit": {
+    "eyebrow": "NUFLAAT / DESIGN FOR EVERYDAY",
+    "title": "Make the everyday extraordinary.",
+    "desc": "Go beyond the ordinary and create a table of your own.",
+    "careers": "EXPLORE NUFLAAT ↗",
+    "contact": ""
+  },
+  "news": {
+    "eyebrow": "05 / DISCOVER MORE",
+    "title": "More to explore.",
+    "link": "",
+    "types": {},
+    "items": [
+      {
+        "name": "Takeaway Cup",
+        "desc": "Cups"
+      },
+      {
+        "name": "Cookie Glass",
+        "desc": "Glassware"
+      },
+      {
+        "name": "Choco Cookie Glass",
+        "desc": "Glassware"
+      },
+      {
+        "name": "Glass Objects",
+        "desc": "Glass objects"
+      },
+      {
+        "name": "Line mug",
+        "desc": "Ceramics"
+      }
+    ]
+  },
+  "footer": {
+    "brand": "Nuflaat",
+    "desc": "Objects for a different everyday.",
+    "menus": [
+      "About",
+      "Collection",
+      "Campaign",
+      "Brand story",
+      "Contact",
+      "KR / EN"
+    ],
+    "groups": [
+      {
+        "title": "EXPLORE",
+        "items": [
+          "About",
+          "Collection",
+          "Campaign"
+        ]
+      },
+      {
+        "title": "INFORMATION",
+        "items": [
+          "Brand story",
+          "Contact",
+          "KR / EN"
+        ]
+      }
+    ],
+    "familySites": [],
+    "address": "",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "copy": "© Nuflaat. All rights reserved.",
+    "concept": "DESIGN CONCEPT / NUFLAAT",
+    "contactUrl": "https://www.nuflaat.com/kr/ko"
+  }
+}

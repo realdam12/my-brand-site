@@ -4,10 +4,10 @@ import SectionTitle from '../common/SectionTitle'
 import './Business.css'
 
 const images = [
-    '/images/11_640x640.jpg',
-    '/images/10_640x640.jpg',
-    '/images/15_640x640.jpg',
-    '/images/07_640x640.jpg'
+    '/images/nuf-collection-1.jpg',
+    '/images/nuf-collection-2.jpg',
+    '/images/nuf-collection-3.jpg',
+    '/images/nuf-collection-4.jpg'
 ]
 
 const Business = () => {
@@ -26,21 +26,20 @@ const Business = () => {
                     linkClass="sm"
                     linkHref="#collection-cards"
                 />
-                <ul className="cards" id="collection-cards">
+                <ul className={`cards${activeIndex !== null ? ' has-active' : ''}`} id="collection-cards" onMouseLeave={() => setActiveIndex(null)}>
                     {images.map((img, index) => (
                         <li key={img}
                             className={index === activeIndex ? 'active' : ''}
-                            onMouseEnter={() => setActiveIndex(index)}
-                            onMouseLeave={() => setActiveIndex(null)}>
+                            onMouseLeave={() => setActiveIndex(prev => prev === index ? null : prev)}>
                             <button type="button" className="card-button"
                                 id={`collection-item-${index + 1}`}
+                                onMouseEnter={() => setActiveIndex(index)}
                                 onFocus={(event) => {
                                     if (event.currentTarget.matches(':focus-visible')) {
                                         setActiveIndex(index)
                                     }
                                 }}
-                                onBlur={() => setActiveIndex(null)}
-                                onClick={() => setActiveIndex(index)}
+                                onBlur={() => setActiveIndex(prev => prev === index ? null : prev)}
                                 aria-pressed={index === activeIndex}>
                                 <div className="image-wrap">
                                     <img src={img} alt="" loading="lazy" />

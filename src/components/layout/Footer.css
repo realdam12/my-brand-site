@@ -1,0 +1,9 @@
+.footer { height: 364px; background: #171c1b; color: #e9eae6; padding: 48px 0 0; }
+.footer-top { display: grid; grid-template-columns: 650px 330px 1fr; min-height: 198px; }
+.footer .logo { font-size: 62px; letter-spacing: -2.5px; }
+.footer .brand p { color: #a7afa9; font-size: 18px; margin-top: 14px; }
+.footer-group h2 { font: 400 16px Arial,sans-serif; letter-spacing: 1.8px; margin: 8px 0 15px; }
+.footer-group li { color: #a7afa9; font-size: 18px; line-height: 1.9; }
+.footer-group button { border: 0; background: none; color: inherit; }
+.footer-group a:hover,.footer-group button:hover { color: white; }
+.footer-bottom { display: flex; justify-content: space-between; border-top: 1px solid #444d48; padding-top: 28px; color: #a7afa9; font-size: 15px; }
