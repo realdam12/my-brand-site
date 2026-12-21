@@ -26,15 +26,15 @@
     .footer-bottom { font-size: 13px; padding-top: 20px; gap: 16px; }
 }
 @media (max-width: 767px) {
-    .footer { padding: 56px 0 52px; }
-    .footer-top { grid-template-columns: 1fr 1fr; gap: 20px 16px; margin-bottom: 24px; }
+    .footer { padding: 68px 0 64px; }
+    .footer-top { grid-template-columns: 1fr 1fr; gap: 28px 16px; margin-bottom: 32px; }
     .footer .brand { grid-column: 1 / -1; }
     .footer .logo { font-size: 38px; letter-spacing: -1.6px; }
-    .footer .brand p { font-size: 13px; margin-top: 4px; }
-    .footer-group h2 { font-size: 15px; letter-spacing: 0; margin: 4px 0 8px; }
-    .footer-group li { font-size: 16px; line-height: 1.9; }
+    .footer .brand p { font-size: 13px; line-height: 1.7; margin-top: 10px; }
+    .footer-group h2 { font-size: 15px; letter-spacing: 0; margin: 4px 0 12px; }
+    .footer-group li { font-size: 16px; line-height: 2.05; }
     .footer .family { grid-column: 1 / -1; max-width: 200px; }
     .footer .family button { padding: 8px 10px; font-size: 12px; }
-    .footer-bottom { display: grid; gap: 8px; padding-top: 24px; font-size: 12px; }
+    .footer-bottom { display: grid; gap: 12px; padding-top: 32px; font-size: 12px; line-height: 1.6; }
     .top-btn { right: 14px; bottom: 14px; width: 40px; height: 40px; }
 }

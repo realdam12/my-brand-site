@@ -165,8 +165,8 @@
     .header .menu-toggle span { width: 24px; }
     .header.menu-open .menu-toggle span:first-child { transform: translateY(5.5px) rotate(45deg); }
     .header.menu-open .menu-toggle span:last-child { transform: translateY(-5.5px) rotate(-45deg); }
-    .m-menu:not([hidden]) { padding-top: 32px; padding-bottom: 24px; }
-    .m-menu .m-gnb a { padding: 20px 0; }
+    .m-menu:not([hidden]) { padding-top: 40px; padding-bottom: 32px; }
+    .m-menu .m-gnb a { padding: 24px 0; line-height: 1.4; }
     .m-menu .m-bottom { padding-top: 32px; }
 }
 @media (prefers-reduced-motion: reduce) {

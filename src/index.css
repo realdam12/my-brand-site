@@ -45,11 +45,11 @@ html.lang-fade .header .gnb, html.lang-fade .m-menu .m-gnb, html.lang-fade .m-me
 }
 @media (max-width: 767px) {
     :root { --gutter: 20px; --compact-header-height: 56px; }
-    .section { padding: 70px 0; }
-    .section-title { display: block; margin-bottom: 36px; }
-    .section-title h2 { font-size: clamp(32px, 9.75vw, 48px); line-height: .98; letter-spacing: -.8px; }
-    .section-title .eyebrow, .eyebrow { font-size: 14px; letter-spacing: 0; margin-bottom: 8px; }
-    .section-desc { font-size: 16px; line-height: 1.5; margin-top: 6px; }
+    .section { padding: 88px 0; }
+    .section-title { display: block; margin-bottom: 46px; }
+    .section-title h2 { font-size: clamp(32px, 9.75vw, 48px); line-height: 1.08; letter-spacing: -.8px; }
+    .section-title .eyebrow, .eyebrow { font-size: 14px; letter-spacing: 0; line-height: 1.5; margin-bottom: 12px; }
+    .section-desc { font-size: 16px; line-height: 1.7; margin-top: 12px; }
     .btn { min-width: 144px; height: 44px; font-size: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {

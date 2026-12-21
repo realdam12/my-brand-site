@@ -22,11 +22,11 @@
     .news .discover-text p { font-size: 15px; }
 }
 @media (max-width: 767px) {
-    .news .section-title { margin-bottom: 38px; }
+    .news .section-title { margin-bottom: 46px; }
     .news .discover-cards {
         width: 100%;
         gap: 16px;
-        padding-bottom: 32px;
+        padding-bottom: 40px;
         border-bottom: 1px solid #c7c8c1;
         scroll-snap-type: x mandatory;
         scrollbar-width: none;
@@ -34,10 +34,10 @@
     .news .discover-cards::-webkit-scrollbar { display: none; }
     .news .discover-cards li { flex-basis: calc((100% - 16px) / 2); scroll-snap-align: start; }
     .news .discover-image { height: auto; aspect-ratio: 1; }
-    .news h3 { font-size: clamp(14px, 4.1vw, 18px); }
-    .news .discover-text { padding: 7px 6px 0; gap: 4px; }
-    .news .discover-text p { font-size: 13px; margin-top: 2px; }
+    .news h3 { font-size: clamp(14px, 4.1vw, 18px); line-height: 1.4; }
+    .news .discover-text { padding: 12px 6px 0; gap: 4px; }
+    .news .discover-text p { font-size: 13px; line-height: 1.65; margin-top: 6px; }
     .news .discover-text span { font-size: 23px; line-height: 1.1; }
-    .news .arrows { margin-top: 12px; gap: 8px; }
+    .news .arrows { margin-top: 16px; gap: 8px; }
     .news .arrows button { width: 30px; height: 30px; font-size: 18px; }
 }

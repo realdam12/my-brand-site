@@ -24,16 +24,16 @@
     .projects .btn { width: 222px; max-width: 100%; }
 }
 @media (max-width: 767px) {
-    .projects .section-title { margin-bottom: 38px; }
+    .projects .section-title { margin-bottom: 46px; }
     .projects .section-title h2 { max-width: 320px; }
-    .projects .edits { display: grid; gap: 40px; }
+    .projects .edits { display: grid; gap: 50px; }
     .projects .edit { grid-template-columns: 1fr; }
-    .projects .edit + .edit { border-top: 1px solid #d2d3ce; padding-top: 40px; }
+    .projects .edit + .edit { border-top: 1px solid #d2d3ce; padding-top: 48px; }
     .projects .edit img, .projects .edit-2 img { grid-column: 1; grid-row: 1; aspect-ratio: 350 / 237; }
-    .projects .edit-text, .projects .edit-2 .edit-text { grid-column: 1; grid-row: 2; padding: 14px 0 0; }
-    .projects .eyebrow { margin-bottom: 4px; }
-    .projects .edit h3 { font-size: clamp(29px, 8.7vw, 40px); letter-spacing: -.6px; margin-bottom: 4px; }
-    .projects .edit-desc { font-size: 15px; line-height: 1.6; margin-bottom: 24px; white-space: pre-line; }
+    .projects .edit-text, .projects .edit-2 .edit-text { grid-column: 1; grid-row: 2; padding: 20px 0 0; }
+    .projects .eyebrow { margin-bottom: 10px; }
+    .projects .edit h3 { font-size: clamp(29px, 8.7vw, 40px); letter-spacing: -.6px; line-height: 1.15; margin-bottom: 12px; }
+    .projects .edit-desc { font-size: 15px; line-height: 1.8; margin-bottom: 30px; white-space: pre-line; }
     .projects .btn { width: 176px; height: 42px; padding: 0 12px; gap: 8px; white-space: nowrap; }
     .projects .btn span { font-size: 20px; line-height: 1; }
 }

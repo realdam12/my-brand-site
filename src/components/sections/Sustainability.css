@@ -26,21 +26,21 @@
     .sustain .dot.active::after { inset: -5px; }
 }
 @media (max-width: 767px) {
-    .sustain .campaign-desc { text-align: left; margin-top: 6px; font-size: 16px; }
+    .sustain .campaign-desc { text-align: left; margin-top: 12px; font-size: 16px; line-height: 1.7; }
     .sustain .slider {
         --slide-width: min(300px, 77vw);
         --slide-step: calc(var(--slide-width) + 9px);
         --slide-height: calc(var(--slide-width) * .7333);
         --side-drop: calc(var(--slide-height) * .195);
-        margin-top: 36px;
-        height: calc(var(--slide-height) + 22px);
+        margin-top: 44px;
+        height: calc(var(--slide-height) + 34px);
     }
     .sustain .slides li img { box-shadow: none; }
     .sustain .slides li:not(.active) img { height: calc(var(--slide-height) * .61); }
     .sustain .nav { width: 30px; height: 30px; top: calc(var(--slide-height) / 2 - 15px); font-size: 23px; }
     .sustain .nav.prev { left: 2px; }
     .sustain .nav.next { right: 2px; }
-    .sustain .pagination { top: calc(var(--slide-height) + 1px); gap: 14px; height: 18px; }
+    .sustain .pagination { top: calc(var(--slide-height) + 8px); gap: 14px; height: 18px; }
     .sustain .dot { width: 5px; height: 5px; }
     .sustain .dot.active::after { inset: -4px; }
 }

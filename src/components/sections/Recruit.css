@@ -12,9 +12,9 @@
     .recruit a { font-size: 15px; margin-top: 28px; }
 }
 @media (max-width: 767px) {
-    .section.recruit { padding: 104px 0 76px; }
-    .recruit .eyebrow { font-size: 14px; letter-spacing: 0; margin-bottom: 12px; }
-    .recruit h2 { font-size: clamp(30px, 8.7vw, 42px); letter-spacing: -.6px; margin-bottom: 24px; }
-    .recruit .desc { font-size: 16px; line-height: 1.5; }
-    .recruit a { font-size: 15px; letter-spacing: .2px; margin-top: 38px; }
+    .section.recruit { padding: 120px 0 96px; }
+    .recruit .eyebrow { font-size: 14px; letter-spacing: 0; line-height: 1.5; margin-bottom: 18px; }
+    .recruit h2 { font-size: clamp(30px, 8.7vw, 42px); letter-spacing: -.6px; line-height: 1.2; margin-bottom: 32px; }
+    .recruit .desc { font-size: 16px; line-height: 1.7; }
+    .recruit a { font-size: 15px; letter-spacing: .2px; margin-top: 46px; }
 }
