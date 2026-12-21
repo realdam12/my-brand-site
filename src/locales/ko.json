@@ -13,7 +13,10 @@
       "CAMPAIGN",
       "STORY"
     ],
-    "language": "KR / EN"
+    "language": "KR / EN",
+    "navigation": "주 메뉴",
+    "closeMenu": "메뉴 닫기",
+    "openMenu": "메뉴 열기"
   },
   "hero": {
     "scroll": "SCROLL ↓",
@@ -205,12 +208,18 @@
         ]
       }
     ],
-    "familySites": [],
+    "familySites": [
+      {
+        "name": "누플랏 공식 사이트",
+        "url": "https://www.nuflaat.com/kr/ko"
+      }
+    ],
     "address": "",
     "privacy": "개인정보처리방침",
     "terms": "이용약관",
     "copy": "© Nuflaat. All rights reserved.",
     "concept": "DESIGN CONCEPT / NUFLAAT",
-    "contactUrl": "https://www.nuflaat.com/kr/ko"
+    "contactUrl": "https://www.nuflaat.com/kr/ko",
+    "backToTop": "맨 위로"
   }
 }

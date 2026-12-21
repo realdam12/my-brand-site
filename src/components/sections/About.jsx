@@ -1,10 +1,35 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
 import useInView from '../../hooks/useInView'
 import './About.css'
 
 const GAP = 200
+
+const CountUp = ({ end, start, delay }) => {
+    const [count, setCount] = useState(0)
+    useEffect(() => {
+        if (!start) return
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            setCount(end)
+            return
+        }
+        let frame
+        let began
+        const timer = setTimeout(() => {
+            const tick = time => {
+                began ??= time
+                const progress = Math.min((time - began) / 700, 1)
+                setCount(Math.round(end * progress))
+                if (progress < 1) frame = requestAnimationFrame(tick)
+            }
+            frame = requestAnimationFrame(tick)
+        }, delay)
+        return () => { clearTimeout(timer); cancelAnimationFrame(frame) }
+    }, [end, start, delay])
+    return <span className="num">{String(count).padStart(2, '0')}</span>
+}
+
 const About = () => {
   const { t } = useTranslation()
   const title = t('about.button', { returnObjects: true })
@@ -31,7 +56,7 @@ const About = () => {
         <ul className={inView ? 'stats in-view' : 'stats'} ref={statsRef}>
           {stats.map((item, index) => (
             <li key={item.label} className="reveal" style={{ '--delay': `${index * GAP}ms` }}>
-              <span className="num">{String(item.num).padStart(2, '0')}</span>
+              <CountUp end={item.num} start={inView} delay={index * GAP} />
               <span className="label">{item.label}</span>
               <span className="arrow" aria-hidden="true">→</span>
             </li>

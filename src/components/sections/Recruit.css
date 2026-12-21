@@ -1,6 +1,17 @@
-.section.recruit { height: 432px; display: grid; place-items: center; text-align: center; background: #192726; color: #f8f7f4; padding: 0; }
+.section.recruit { display: grid; place-items: center; text-align: center; background: #192726; color: #f8f7f4; }
 .recruit .eyebrow { color: #b8c2bd; letter-spacing: 3px; margin-bottom: 38px; }
 .recruit h2 { font: 400 76px/1.12 'Times New Roman',Georgia,serif; letter-spacing: -2px; margin-bottom: 22px; }
 .recruit .desc { color: #d7ded8; font-size: 24px; }
 .recruit a { display: inline-block; margin-top: 30px; font-size: 17px; letter-spacing: 1px; }
 .recruit a:hover { text-decoration: underline; }
+
+@media (max-width: 1200px) {
+    .recruit .eyebrow { margin-bottom: 24px; font-size: 15px; }
+    .recruit h2 { font-size: 50px; margin-bottom: 16px; }
+    .recruit .desc { font-size: 18px; }
+    .recruit a { font-size: 15px; margin-top: 28px; }
+}
+@media (max-width: 767px) {
+    .recruit h2 { font-size: 36px; letter-spacing: -1px; }
+    .recruit .desc { font-size: 16px; }
+}

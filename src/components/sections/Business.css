@@ -1,15 +1,12 @@
-/* 1920px 시안: 전체 섹션 1117px, 구분선 y=960px */
+/* 섹션 패딩은 index.css 공통 속성에서 관리 */
 .section.business {
     box-sizing: border-box;
-    height: 1117px;
-    padding: 100px 0 0;
     background: #f5f5f5;
     color: #1c1c1a;
-    scroll-margin-top: 70px;
 }
 
 .business .inner {
-    width: calc(100% - 320px);
+    width: calc(100% - 2 * var(--gutter));
     max-width: 1600px;
     height: auto;
     padding: 0;
@@ -72,7 +69,7 @@
 .business .section-title .btn.sm::before { display: none; }
 .business .section-title .btn.sm:hover { color: #777; }
 
-/* y=303~920: 미리 확보한 고정 공간. 높이/패딩 애니메이션 없음 */
+/* 미리 확보한 고정 공간. 높이/패딩 애니메이션 없음 */
 .business .cards {
     position: relative;
     left: 50%;
@@ -177,7 +174,7 @@
     line-height: 1.2;
 }
 
-/* y=960: 호버와 무관하게 고정 */
+/* 호버와 무관하게 고정 */
 .business .collection-bottom {
     display: flex;
     align-items: center;
@@ -198,4 +195,40 @@
 .business a:focus-visible {
     outline: 2px solid #1c1c1a;
     outline-offset: 4px;
+}
+
+@media (max-width: 1440px) {
+    .business .section-title h2 { font-size: 64px; }
+    .business .cards { height: 530px; }
+    .business .image-wrap { height: 378px; }
+    .business .cards li.active .image-wrap { height: 414px; }
+}
+@media (max-width: 1200px) {
+    .business .section-title { height: auto; margin-bottom: 54px; }
+    .business .section-title h2 { font-size: 52px; }
+    .business .section-title .section-desc { font-size: 18px; }
+    .business .section-title .btn.sm { position: static; align-self: center; flex-shrink: 0; width: auto; font-size: 16px; }
+    .business .cards, .business .cards.has-active { position: static; transform: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; height: auto; gap: 30px 16px; }
+    .business .cards li { height: auto; }
+    .business .cards li .card-button, .business .cards li.active .card-button { position: static; transform: none; }
+    .business .image-wrap, .business .cards li.active .image-wrap { height: auto; aspect-ratio: 1.52; }
+    .business .image-wrap img { transition: transform .45s ease; }
+    .business .cards li.active .image-wrap img { transform: scale(1.04); }
+    .business .card-text { height: auto; min-height: 78px; padding: 14px 15px 0; }
+    .business .card-text h3, .business .cards li.active .card-text h3 { font-size: 24px; font-weight: 400; }
+    .business .card-text .desc { font-size: 17px; }
+    .business .collection-bottom { margin-top: 36px; padding-top: 24px; }
+}
+@media (max-width: 767px) {
+    .business .section-title { margin-bottom: 30px; }
+    .business .section-title h2 { font-size: clamp(34px, 8.5vw, 48px); }
+    .business .section-title .section-desc { font-size: 16px; }
+    .business .section-title .btn.sm { display: inline-flex; margin-top: 12px; }
+    .business .cards, .business .cards.has-active { gap: 20px 12px; }
+    .business .image-wrap, .business .cards li.active .image-wrap { aspect-ratio: 1; }
+    .business .card-text { padding: 10px 0 0; gap: 3px; min-height: 66px; }
+    .business .card-text h3, .business .cards li.active .card-text h3 { font-size: 16px; margin-bottom: 4px; }
+    .business .card-text .desc { font-size: 13px; }
+    .business .arrow { font-size: 18px; }
+    .business .collection-bottom { font-size: 12px; margin-top: 24px; padding-top: 16px; gap: 12px; }
 }

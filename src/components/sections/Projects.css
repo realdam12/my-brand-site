@@ -1,4 +1,4 @@
-.section.projects { height: 1401px; padding: 90px 0 0; background: white; }
+.section.projects { background: white; }
 .projects .section-title { margin: 0 0 53px; }
 .projects .edit { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
 .projects .edit img { width: 100%; height: 550px; object-fit: cover; }
@@ -9,3 +9,26 @@
 .projects .edit h3 { font: 400 62px/1.1 'Times New Roman',Georgia,serif; letter-spacing: -1.5px; margin-bottom: 20px; }
 .projects .edit-desc { font-size: 23px; line-height: 1.75; white-space: pre-line; color: #62645f; margin-bottom: 36px; }
 .projects .btn { width: 243px; }
+
+@media (max-width: 1440px) {
+    .projects .edit-text { padding: 0 48px; }
+    .projects .edit-2 .edit-text { padding: 0 48px 0 0; }
+}
+@media (max-width: 1200px) {
+    .projects .section-title { margin-bottom: 48px; }
+    .projects .edit img { height: auto; aspect-ratio: 480 / 363; }
+    .projects .edit-2 img { height: auto; aspect-ratio: 480 / 323; }
+    .projects .edit-text, .projects .edit-2 .edit-text { padding: 16px 20px; }
+    .projects .edit h3 { font-size: 45px; margin-bottom: 16px; }
+    .projects .edit-desc { font-size: 18px; line-height: 1.7; margin-bottom: 24px; }
+    .projects .btn { width: 222px; max-width: 100%; }
+}
+@media (max-width: 767px) {
+    .projects .section-title { margin-bottom: 32px; }
+    .projects .edits { display: grid; gap: 40px; }
+    .projects .edit { grid-template-columns: 1fr; }
+    .projects .edit img, .projects .edit-2 img { grid-column: 1; grid-row: 1; aspect-ratio: 4 / 3; }
+    .projects .edit-text, .projects .edit-2 .edit-text { grid-column: 1; grid-row: 2; padding: 20px 0 0; }
+    .projects .edit h3 { font-size: 36px; }
+    .projects .edit-desc { font-size: 16px; white-space: normal; }
+}

@@ -1,18 +1,17 @@
 import React, { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import './Hero.css'
-const images = ['/images/nuf-hero-1.jpg', '/images/nuf-hero-2.jpg', '/images/nuf-hero-3.jpg']
+import useLoopSlider from '../../hooks/useLoopSlider'
+const images = ['/images/27_1920x983.png', '/images/25_1920x983.png', '/images/26_1920x1080.png']
 const DELAY = 5000
 const Hero = () => {
     const { t } = useTranslation()
     const slides = t('hero.slides', { returnObjects: true })
-    const [current, setCurrent] = useState(0)
+    const { current, goNext, goPrev } = useLoopSlider(slides.length)
     const [isPlaying, setIsPlaying] = useState(true)
     const [videoFailed, setVideoFailed] = useState(false)
     const [videoReady, setVideoReady] = useState(false)
-    const goNext = () => setCurrent(p => (p + 1) % slides.length)
-    const goPrev = () => setCurrent(p => (p - 1 + slides.length) % slides.length)
-    useEffect(() => { if (!isPlaying) return; const timer = setTimeout(() => setCurrent(p => (p + 1) % slides.length), DELAY); return () => clearTimeout(timer) }, [isPlaying, current, slides.length])
+    useEffect(() => { if (!isPlaying) return; const timer = setTimeout(goNext, DELAY); return () => clearTimeout(timer) }, [isPlaying, current, goNext])
     const slide = slides[current]
     return <section className="hero" id="home">
         {images.map((img, i) => <div key={img} className={`bg${i === current ? ' active' : ''}`} style={{ backgroundImage: `url(${img})` }}>{i === 0 && current === 0 && !videoFailed && <video className={`bg-video${videoReady ? ' ready' : ''}`} src="/images/Main_PC.mp4" autoPlay muted loop playsInline onCanPlay={() => setVideoReady(true)} onError={() => { setVideoFailed(true); setVideoReady(false) }} />}</div>)}

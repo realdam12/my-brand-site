@@ -4,9 +4,33 @@ import SectionTitle from '../common/SectionTitle'
 import Button from '../common/Button'
 import useInView from '../../hooks/useInView'
 import './Projects.css'
-const images=['/images/nuf-edit-1.jpg','/images/nuf-edit-2.jpg']
-const Projects=()=>{
- const {t}=useTranslation(); const items=t('projects.items',{returnObjects:true}); const [ref,inView]=useInView(.15)
- return <section className="section projects" id="projects"><div className="inner"><SectionTitle eyebrow={t('projects.eyebrow')} title={t('projects.title')}/><div ref={ref} className={`edits${inView?' in-view':''}`}>{items.map((item,i)=><article className={`edit edit-${i+1} reveal`} key={item.meta} style={{'--delay':`${i*120}ms`}}><img src={images[i]} alt={item.name}/><div className="edit-text"><p className="eyebrow">{item.meta}</p><h3>{item.title}</h3><p className="edit-desc">{item.desc}</p><Button href="#news">{item.button}<span aria-hidden="true">→</span></Button></div></article>)}</div></div></section>
+const images = ['/images/08_Editorial_01.png', '/images/09_Editorial_02.png']
+
+const ProjectRow = ({ item, index }) => {
+    const [ref, inView] = useInView(0.2)
+    return (
+        <article ref={ref} className={`edit edit-${index + 1}${inView ? ' in-view' : ''}`}>
+            <img className="reveal fade" style={{ '--delay': '0.6s' }} src={images[index]} alt={item.name} loading="lazy" />
+            <div className="edit-text">
+                <p className="eyebrow reveal">{item.meta}</p>
+                <h3 className="reveal" style={{ '--delay': '0.1s' }}>{item.title}</h3>
+                <p className="edit-desc reveal" style={{ '--delay': '0.25s' }}>{item.desc}</p>
+                <div className="reveal" style={{ '--delay': '0.4s' }}>
+                    <Button href="#news">{item.button}<span aria-hidden="true">→</span></Button>
+                </div>
+            </div>
+        </article>
+    )
+}
+
+const Projects = () => {
+    const { t } = useTranslation()
+    const items = t('projects.items', { returnObjects: true })
+    return <section className="section projects" id="projects">
+        <div className="inner">
+            <SectionTitle eyebrow={t('projects.eyebrow')} title={t('projects.title')} />
+            <div className="edits">{items.map((item, index) => <ProjectRow key={item.meta} item={item} index={index} />)}</div>
+        </div>
+    </section>
 }
 export default Projects

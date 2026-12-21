@@ -13,7 +13,10 @@
       "CAMPAIGN",
       "STORY"
     ],
-    "language": "KR / EN"
+    "language": "KR / EN",
+    "navigation": "Main navigation",
+    "closeMenu": "Close menu",
+    "openMenu": "Open menu"
   },
   "hero": {
     "scroll": "SCROLL ↓",
@@ -205,12 +208,18 @@
         ]
       }
     ],
-    "familySites": [],
+    "familySites": [
+      {
+        "name": "Nuflaat official site",
+        "url": "https://www.nuflaat.com/kr/ko"
+      }
+    ],
     "address": "",
     "privacy": "Privacy Policy",
     "terms": "Terms of Use",
     "copy": "© Nuflaat. All rights reserved.",
     "concept": "DESIGN CONCEPT / NUFLAAT",
-    "contactUrl": "https://www.nuflaat.com/kr/ko"
+    "contactUrl": "https://www.nuflaat.com/kr/ko",
+    "backToTop": "Back to top"
   }
 }

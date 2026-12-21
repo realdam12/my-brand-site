@@ -4,10 +4,10 @@ import SectionTitle from '../common/SectionTitle'
 import './Business.css'
 
 const images = [
-    '/images/nuf-collection-1.jpg',
-    '/images/nuf-collection-2.jpg',
-    '/images/nuf-collection-3.jpg',
-    '/images/nuf-collection-4.jpg'
+    '/images/11_640x640.jpg',
+    '/images/10_640x640.jpg',
+    '/images/15_640x640.jpg',
+    '/images/07_640x640.jpg'
 ]
 
 const Business = () => {
