@@ -220,17 +220,20 @@
     .business .collection-bottom { margin-top: 36px; padding-top: 24px; }
 }
 @media (max-width: 767px) {
-    .business .section-title { margin-bottom: 30px; }
-    .business .section-title h2 { font-size: clamp(34px, 8.5vw, 48px); }
-    .business .section-title .section-desc { font-size: 16px; }
-    .business .section-title .btn.sm { display: inline-flex; margin-top: 12px; }
-    .business .cards, .business .cards.has-active { gap: 20px 12px; }
-    .business .image-wrap, .business .cards li.active .image-wrap { aspect-ratio: 1; }
-    .business .card-text { padding: 10px 0 0; gap: 3px; min-height: 66px; }
-    .business .card-text h3, .business .cards li.active .card-text h3 { font-size: 16px; margin-bottom: 4px; }
-    .business .card-text .desc { font-size: 13px; }
+    .business .section-title { display: block; margin-bottom: 34px; }
+    .business .section-title .eyebrow { font-size: 14px; line-height: 1.25; letter-spacing: 0; margin-bottom: 6px; }
+    .business .section-title h2 { font-size: clamp(32px, 9.75vw, 48px); line-height: .98; letter-spacing: -.8px; margin-bottom: 4px; }
+    .business .section-title .section-desc { font-size: 16px; line-height: 1.5; }
+    .business .section-title .btn.sm { display: flex; justify-content: flex-end; width: max-content; height: auto; min-height: 20px; margin: 12px 0 0 auto; padding-bottom: 3px; font-size: 15px; letter-spacing: 0; }
+    .business .cards, .business .cards.has-active { gap: 12px 10px; }
+    .business .image-wrap, .business .cards li.active .image-wrap { aspect-ratio: 170 / 151; }
+    .business .cards li.active .image-wrap img { transform: none; }
+    .business .card-text { padding: 5px 6px 0; gap: 4px; min-height: 45px; }
+    .business .card-text h3, .business .cards li.active .card-text h3 { font-size: clamp(14px, 4.1vw, 18px); margin-bottom: 2px; line-height: 1.2; }
+    .business .card-text .desc { font-size: 12px; }
     .business .arrow { font-size: 18px; }
-    .business .collection-bottom { font-size: 12px; margin-top: 24px; padding-top: 16px; gap: 12px; }
+    .business .collection-bottom { font-size: 12px; line-height: 1.4; margin-top: 32px; padding-top: 10px; gap: 8px; }
+    .business .collection-bottom a { letter-spacing: 0; text-align: right; }
 }
 
 /* 태블릿: 전체 2×2 영역을 고정하고 활성 카드에만 공간을 더 배정 */

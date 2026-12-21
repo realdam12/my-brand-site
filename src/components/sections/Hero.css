@@ -223,17 +223,19 @@
     .hero .bar { width: 126px; }
 }
 @media (max-width: 767px) {
-    .hero { height: 680px; min-height: 580px; height: max(580px, 88svh); }
+    .hero { height: clamp(600px, 168.5vw, 720px); min-height: 0; }
     .hero .bg { background-position: 62% center; }
     .hero .bg-video { object-position: 62% center; }
     .hero .bg::after { background: linear-gradient(90deg, #10191bd9, #10191b65 65%, #10191b30); }
-    .hero .text { padding: 64px 0 76px; }
-    .hero .eyebrow { font-size: 12px; letter-spacing: 1.8px; }
-    .hero h1 { font-size: clamp(48px, 12vw, 66px); }
-    .hero .desc { font-size: 18px; }
-    .hero .small { font-size: 15px; }
-    .hero .controls { gap: 12px; bottom: 26px; }
-    .hero .bar { width: clamp(60px, 22vw, 126px); }
+    .hero .text { padding: 42px 0 46px; }
+    .hero .eyebrow { font-size: 14px; letter-spacing: 3px; margin-bottom: 8px; }
+    .hero h1 { font-size: clamp(42px, 13.3vw, 62px); line-height: .94; margin-bottom: 20px; letter-spacing: -1px; }
+    .hero .desc { font-size: 18px; margin-bottom: 12px; }
+    .hero .small { font-size: 14px; }
+    .hero .hero-link { min-width: 206px; height: 50px; margin-top: 42px; padding: 0 20px; font-size: 14px; }
+    .hero .controls { width: 100%; justify-content: space-between; gap: 10px; bottom: 38px; }
+    .hero .bar { width: clamp(70px, 28vw, 110px); }
     .hero .buttons { gap: 0; }
-    .hero .count, .hero .count strong, .hero .count span { font-size: 14px; }
+    .hero .buttons button { width: 28px; }
+    .hero .count, .hero .count strong, .hero .count span { font-size: 13px; }
 }
