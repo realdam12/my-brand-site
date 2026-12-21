@@ -262,8 +262,8 @@
 
     .business .cards li {
         display: flex;
-        justify-content: center;
-        align-items: center;
+        justify-content: flex-start;
+        align-items: flex-start;
         height: 100%;
         min-height: 0;
     }
@@ -276,7 +276,10 @@
         max-width: calc(var(--card-area-width) * .5);
         max-height: calc(var(--card-area-height) * .5);
         min-height: 0;
-        transition: max-width .45s ease, max-height .45s ease;
+        margin-left: 0;
+        margin-top: 0;
+        transition: max-width .45s ease, max-height .45s ease,
+                    margin-left .45s ease, margin-top .45s ease;
     }
 
     .business .cards li.active .card-button {
@@ -284,10 +287,22 @@
         max-height: calc(var(--card-area-height) * .57);
     }
 
-    /* 커진 행/열에 있는 다른 카드도 기본 크기보다 작게 유지 */
+    /* 비활성 카드 3개는 좁아진 그리드 칸과 똑같은 크기 */
     .business .cards.has-active li:not(.active) .card-button {
-        max-width: calc(var(--card-area-width) * .47);
-        max-height: calc(var(--card-area-height) * .47);
+        max-width: calc(var(--card-area-width) * .43);
+        max-height: calc(var(--card-area-height) * .43);
+    }
+
+    /* 왼쪽 카드 확대: 같은 열의 작은 카드를 오른쪽으로 모음 */
+    .business .cards:has(> li:nth-child(odd).active)
+        > li:nth-child(odd):not(.active) .card-button {
+        margin-left: calc(var(--card-area-width) * .14);
+    }
+
+    /* 위쪽 카드 확대: 같은 행의 작은 카드를 아래쪽으로 모음 */
+    .business .cards:has(> li:nth-child(-n+2).active)
+        > li:nth-child(-n+2):not(.active) .card-button {
+        margin-top: calc(var(--card-area-height) * .14);
     }
 
     .business .image-wrap,
