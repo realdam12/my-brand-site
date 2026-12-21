@@ -17,10 +17,36 @@ html.lang-fade .header .gnb, html.lang-fade .m-menu .m-gnb, html.lang-fade .m-me
 .section-title h2 span { display: block; }
 .section-desc { font-size: 24px; color: #62645f; margin-top: 12px; }
 .btn { display: inline-flex; align-items: center; justify-content: space-between; gap: 24px; min-width: 206px; height: 58px; padding: 0 24px; border: 1px solid currentColor; font: 400 17px/1.2 Arial,sans-serif; color: inherit; background: transparent; transition: background .25s, color .25s; }
-.btn:hover { color: #fff; background: var(--ink); border-color: var(--ink); }
+.btn:not(.sm), .hero .hero-link {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    --hover-fill: var(--ink);
+    transition: color .35s ease, border-color .35s ease;
+}
+.btn.white, .hero .hero-link { --hover-fill: #fff; }
+.btn:not(.sm)::before, .hero .hero-link::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    left: var(--hover-x, 50%);
+    top: var(--hover-y, 50%);
+    width: 250%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--hover-fill);
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform .5s ease;
+    pointer-events: none;
+}
+.btn:not(.sm):is(:hover, :focus-visible)::before,
+.hero .hero-link:is(:hover, :focus-visible)::before {
+    transform: translate(-50%, -50%) scale(1);
+}
+.btn:not(.sm):is(:hover, :focus-visible) { color: #fff; border-color: var(--ink); }
 .btn.sm { min-width: 0; width: auto; height: auto; padding: 0 0 8px; border: 0; border-bottom: 1px solid currentColor; }
 .btn.sm:hover { color: #777; background: transparent; }
-.btn.white:hover { color: #192726; background: #fff; border-color: #fff; }
+.btn.white:is(:hover, :focus-visible) { color: #192726; border-color: #fff; }
 .reveal { opacity: 0; transform: translateY(20px); transition: opacity .6s, transform .6s; transition-delay: var(--delay,0ms); }
 .reveal.fade { transform: none; }
 .in-view .reveal { opacity: 1; transform: translateY(0); }
@@ -55,4 +81,5 @@ html.lang-fade .header .gnb, html.lang-fade .m-menu .m-gnb, html.lang-fade .m-me
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .reveal, .in-view .reveal { opacity: 1; transform: none; transition: none; }
+    .btn:not(.sm), .btn:not(.sm)::before, .hero .hero-link, .hero .hero-link::before, .hero .hero-link .arrow { transition: none; }
 }

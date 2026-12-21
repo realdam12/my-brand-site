@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
 import './News.css'
 
-const images = ['/images/10_Discover_01.jpg','/images/13_640x640.jpg','/images/18_640x640.jpg','/images/16_640x640.jpg','/images/09_640x640.jpg']
+const images = ['/images/10_Discover_01.jpg','/images/13_640x640.jpg','/images/18_640x640.jpg','/images/16_640x640.jpg','/images/09_640x640.jpg','/images/14_640x640.jpg']
 
 const News = () => {
     const { t } = useTranslation()
@@ -25,7 +25,7 @@ const News = () => {
             <SectionTitle eyebrow={t('news.eyebrow')} title={t('news.title')} />
             <ul ref={listRef} className="discover-cards" aria-label={t('news.title')}>
                 {items.map((item, i) => <li key={item.name}><a href="https://www.nuflaat.com/kr/ko" target="_blank" rel="noreferrer">
-                    <div className="discover-image"><img src={images[i]} alt={item.name} loading="lazy" /></div>
+                    <div className="discover-image"><img src={images[i]} alt={item.name} loading="lazy" /><span className="discover-overlay" aria-hidden="true"><span>→</span></span></div>
                     <div className="discover-text"><div><h3>{item.name}</h3><p>{item.desc}</p></div><span aria-hidden="true">→</span></div>
                 </a></li>)}
             </ul>

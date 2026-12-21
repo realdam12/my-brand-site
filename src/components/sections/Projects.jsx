@@ -10,7 +10,9 @@ const ProjectRow = ({ item, index }) => {
     const [ref, inView] = useInView(0.2)
     return (
         <article ref={ref} className={`edit edit-${index + 1}${inView ? ' in-view' : ''}`}>
-            <img className="reveal fade" style={{ '--delay': '0.6s' }} src={images[index]} alt={item.name} loading="lazy" />
+            <div className="edit-photo reveal fade" style={{ '--delay': '0.6s' }}>
+                <img src={images[index]} alt={item.name} loading="lazy" />
+            </div>
             <div className="edit-text">
                 <p className="eyebrow reveal">{item.meta}</p>
                 <h3 className="reveal" style={{ '--delay': '0.1s' }}>{item.title}</h3>

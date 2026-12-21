@@ -17,6 +17,21 @@ function App() {
         const lenis = new Lenis({ duration: 1.2, autoRaf: true })
         return () => lenis.destroy()
     }, [])
+    useEffect(() => {
+        const selector = '.btn:not(.sm), .hero-link'
+        const onPointer = event => {
+            if (event.pointerType === 'touch') return
+            const button = event.target.closest?.(selector)
+            if (!button || button.contains(event.relatedTarget)) return
+            const rect = button.getBoundingClientRect()
+            button.style.setProperty('--hover-x', `${event.clientX - rect.left}px`)
+            button.style.setProperty('--hover-y', `${event.clientY - rect.top}px`)
+        }
+        document.addEventListener('pointerover', onPointer)
+        return () => {
+            document.removeEventListener('pointerover', onPointer)
+        }
+    }, [])
     return <><Header /><main><Hero /><About /><Business /><Sustainability /><Projects /><Recruit /><News /></main><Footer /></>
 }
 export default App

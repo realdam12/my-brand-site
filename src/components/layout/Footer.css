@@ -11,7 +11,10 @@
 .footer .family { position: relative; align-self: start; }
 .footer .family button { width: 100%; border: 1px solid #a7afa9; display: flex; justify-content: space-between; align-items: center; padding: 12px; background: transparent; color: inherit; font-size: 13px; }
 .footer .family ul { position: absolute; bottom: 100%; left: 0; right: 0; background: #171c1b; border: 1px solid #a7afa9; padding: 12px; font-size: 13px; z-index: 3; }
-.footer .family a:hover { color: #fff; text-decoration: underline; }
+.footer .family ul { max-height: min(360px, 60vh); overflow-y: auto; overscroll-behavior: contain; }
+.footer .family li + li { border-top: 1px solid #ffffff22; }
+.footer .family a { display: block; padding: 8px 0; overflow-wrap: anywhere; transition: color .25s ease; }
+.footer .family a:hover, .footer .family a:focus-visible { color: #fff; text-decoration: underline; }
 .top-btn { position: fixed; right: 24px; bottom: 24px; z-index: 90; width: 54px; height: 54px; border: 1px solid #ddd; border-radius: 50%; display: grid; place-content: center; background: #fff; color: #192726; font-size: 17px; line-height: 1.1; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .25s, visibility .25s; box-shadow: 0 3px 15px #0002; }
 .top-btn span { font-size: 10px; }
 .top-btn.show { opacity: 1; visibility: visible; pointer-events: auto; }

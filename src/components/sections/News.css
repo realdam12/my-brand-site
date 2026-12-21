@@ -3,9 +3,14 @@
 .news .discover-cards { display: flex; gap: 30px; width: calc(100% + var(--gutter)); overflow-x: auto; padding-bottom: 8px; scrollbar-width: none; }
 .news .discover-cards::-webkit-scrollbar { display: none; }
 .news .discover-cards li { flex: 0 0 335px; }
-.news .discover-image { height: 335px; overflow: hidden; background: #e4e4e4; }
+.news .discover-image { position: relative; height: 335px; overflow: hidden; background: #e4e4e4; }
 .news .discover-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
-.news a:hover img { transform: scale(1.05); }
+.news .discover-cards a { display: block; }
+.news .discover-overlay { position: absolute; inset: 0; display: grid; place-items: center; background: #10191b70; color: #fff; opacity: 0; transition: opacity .35s ease; pointer-events: none; }
+.news .discover-overlay span { font-size: 34px; transform: translateX(-12px); transition: transform .35s ease; }
+.news .discover-cards a:is(:hover, :focus-visible) img { transform: scale(1.05); }
+.news .discover-cards a:is(:hover, :focus-visible) .discover-overlay { opacity: 1; }
+.news .discover-cards a:is(:hover, :focus-visible) .discover-overlay span { transform: translateX(0); }
 .news .discover-text { padding: 16px 14px 0; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
 .news h3 { font-size: 24px; font-weight: 400; line-height: 1.3; }
 .news .discover-text p { color: #777972; font-size: 17px; margin-top: 8px; }
@@ -13,7 +18,8 @@
 
 .news .arrows { display: flex; gap: 10px; justify-content: flex-end; margin-top: 20px; }
 .news .arrows button { width: 42px; height: 42px; border: 1px solid #a7afa9; background: transparent; color: inherit; font-size: 22px; }
-.news .arrows button:hover { background: var(--ink); color: white; }
+.news .arrows button { transition: background .3s ease, color .3s ease, border-color .3s ease; }
+.news .arrows button:is(:hover, :focus-visible) { background: var(--ink); color: white; }
 @media (max-width: 1200px) {
     .news .discover-cards { gap: 16px; }
     .news .discover-cards li { flex-basis: 245px; }
@@ -39,4 +45,9 @@
     .news .discover-text span { font-size: 23px; line-height: 1.1; }
     .news .arrows { margin-top: 16px; gap: 8px; }
     .news .arrows button { width: 30px; height: 30px; font-size: 18px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .news .discover-image img, .news .discover-overlay, .news .discover-overlay span, .news .arrows button { transition: none; }
+    .news .discover-cards a:is(:hover, :focus-visible) img { transform: none; }
 }

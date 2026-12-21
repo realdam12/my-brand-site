@@ -100,11 +100,11 @@
     border: 1px solid #fff;
     color: #fff;
     font-size: 17px;
-    transition: background .3s, color .3s;
+    transition: color .35s ease, border-color .35s ease;
 }
 
-.hero .hero-link:hover {
-    background: #fff;
+.hero .hero-link:is(:hover, :focus-visible) {
+    background: transparent;
     color: #10191b;
 }
 
@@ -113,7 +113,7 @@
     transition: transform .3s;
 }
 
-.hero .hero-link:hover .arrow {
+.hero .hero-link:is(:hover, :focus-visible) .arrow {
     transform: translateX(5px);
 }
 
@@ -126,6 +126,8 @@
     align-items: center;
     gap: 24px;
     width: max-content;
+    max-width: 100%;
+    justify-content: center;
 }
 
 .hero .count {
@@ -219,7 +221,7 @@
     .hero .desc { font-size: 23px; margin-bottom: 8px; }
     .hero .small { font-size: 16px; }
     .hero .hero-link { min-width: 202px; height: 48px; margin-top: 24px; font-size: 15px; padding: 0 16px; }
-    .hero .controls { left: 0; bottom: 30px; transform: none; gap: 18px; }
+    .hero .controls { bottom: 30px; gap: 18px; }
     .hero .bar { width: 126px; }
 }
 @media (max-width: 767px) {
@@ -233,7 +235,7 @@
     .hero .desc { font-size: 18px; line-height: 1.7; margin-bottom: 16px; }
     .hero .small { font-size: 14px; line-height: 1.7; }
     .hero .hero-link { min-width: 206px; height: 50px; margin-top: 48px; padding: 0 20px; font-size: 14px; }
-    .hero .controls { width: 100%; justify-content: space-between; gap: 10px; bottom: 42px; }
+    .hero .controls { gap: 10px; bottom: 42px; }
     .hero .bar { width: clamp(70px, 28vw, 110px); }
     .hero .buttons { gap: 0; }
     .hero .buttons button { width: 28px; }

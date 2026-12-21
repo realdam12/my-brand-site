@@ -46,7 +46,7 @@ const Footer = () => {
                 </div>)}
                 <div className={`family${isOpen ? ' open' : ''}`} ref={familyRef}>
                     <button type="button" aria-expanded={isOpen} aria-controls="family-sites" onClick={() => setIsOpen(open => !open)}>FAMILY SITE <span aria-hidden="true">{isOpen ? '−' : '+'}</span></button>
-                    <ul id="family-sites" hidden={!isOpen}>{sites.map(site => <li key={site.name}><a href={site.url} target="_blank" rel="noreferrer">{site.name} ↗</a></li>)}</ul>
+                    <ul id="family-sites" hidden={!isOpen} data-lenis-prevent>{sites.map(site => <li key={site.name}><a href={site.url} target="_blank" rel="noreferrer">{site.name} ↗</a></li>)}</ul>
                 </div>
             </div>
             <div className="footer-bottom"><p>{t('footer.copy')}</p><p>{t('footer.concept')}</p></div>
