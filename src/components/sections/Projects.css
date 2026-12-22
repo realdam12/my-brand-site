@@ -1,9 +1,11 @@
 .section.projects { background: white; }
 .projects .section-title { margin: 0 0 53px; }
 .projects .edit { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
-.projects .edit-photo { height: 550px; overflow: hidden; }
-.projects .edit-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
-.projects .edit-photo:hover img { transform: scale(1.05); }
+.projects .edit-photo { position: relative; height: 550px; overflow: hidden; }
+.projects .edit-photo img { width: 100%; height: 100%; object-fit: cover; }
+.projects .edit-photo-hover { position: absolute; inset: 0; opacity: 0; transition: opacity .45s ease; pointer-events: none; }
+.projects .edit-photo:hover .edit-photo-hover,
+.projects .edit:has(.btn:focus-visible) .edit-photo-hover { opacity: 1; }
 .projects .edit-2 .edit-photo { grid-column: 2; grid-row: 1; height: 500px; }
 .projects .edit-text { padding: 0 100px; }
 .projects .edit-2 .edit-text { grid-column: 1; grid-row: 1; padding: 0 100px 0 0; }
@@ -41,6 +43,5 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .projects .edit-photo img { transition: none; }
-    .projects .edit-photo:hover img { transform: none; }
+    .projects .edit-photo-hover { transition: none; }
 }

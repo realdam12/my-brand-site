@@ -4,14 +4,18 @@ import SectionTitle from '../common/SectionTitle'
 import Button from '../common/Button'
 import useInView from '../../hooks/useInView'
 import './Projects.css'
-const images = ['/images/08_Editorial_01.png', '/images/09_Editorial_02.png']
+const images = [
+    { main: '/images/08_Editorial_01.png', hover: '/images/05_1920x1920.png' },
+    { main: '/images/09_Editorial_02.png', hover: '/images/04_1920x1920.png' },
+]
 
 const ProjectRow = ({ item, index }) => {
     const [ref, inView] = useInView(0.2)
     return (
         <article ref={ref} className={`edit edit-${index + 1}${inView ? ' in-view' : ''}`}>
             <div className="edit-photo reveal fade" style={{ '--delay': '0.6s' }}>
-                <img src={images[index]} alt={item.name} loading="lazy" />
+                <img src={images[index].main} alt={item.name} loading="lazy" />
+                <img className="edit-photo-hover" src={images[index].hover} alt="" aria-hidden="true" loading="lazy" />
             </div>
             <div className="edit-text">
                 <p className="eyebrow reveal">{item.meta}</p>
