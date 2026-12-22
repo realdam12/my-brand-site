@@ -2,7 +2,11 @@ import React, { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import './Hero.css'
 import useLoopSlider from '../../hooks/useLoopSlider'
-const images = ['/images/27_1920x983.png', '/images/25_1920x983.png', '/images/26_1920x1080.png']
+const images = [
+    '/images/26_1920x1080.png',
+    '/images/25_1920x983.png',
+    '/images/27_1920x983.png'
+]
 const DELAY = 5000
 const Hero = () => {
     const { t } = useTranslation()
