@@ -71,7 +71,6 @@ const Business = () => {
                                         <h3>{items[index]?.name}</h3>
                                         <p className="desc">{items[index]?.desc}</p>
                                     </div>
-                                    <span className="arrow" aria-hidden="true">→</span>
                                 </div>
                             </button>
                         </li>

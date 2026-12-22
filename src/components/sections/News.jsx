@@ -26,7 +26,7 @@ const News = () => {
             <ul ref={listRef} className="discover-cards" aria-label={t('news.title')}>
                 {items.map((item, i) => <li key={item.name}><a href="https://www.nuflaat.com/kr/ko" target="_blank" rel="noreferrer">
                     <div className="discover-image"><img src={images[i]} alt={item.name} loading="lazy" /><span className="discover-overlay" aria-hidden="true"><span>→</span></span></div>
-                    <div className="discover-text"><div><h3>{item.name}</h3><p>{item.desc}</p></div><span aria-hidden="true">→</span></div>
+                    <div className="discover-text"><h3>{item.name}</h3><p>{item.desc}</p></div>
                 </a></li>)}
             </ul>
             <div className="arrows">
